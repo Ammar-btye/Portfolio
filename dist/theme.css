@@ -3,8 +3,8 @@
   --gold: #ffc904;
   --ink: #061611;
   --accent: linear-gradient(105deg, var(--green) 3%, #7fcc68 53%, var(--gold) 97%);
-  --display: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
-  --body: 'DM Sans', Arial, sans-serif;
+  --display: var(--body);
+  --body: 'Times New Roman', Times, serif;
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: var(--body); }

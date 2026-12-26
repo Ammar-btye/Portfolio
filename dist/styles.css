@@ -35,7 +35,7 @@ nav a:hover, .text-link:hover { text-decoration: underline; text-underline-offse
 }
 .bio { padding-bottom: 4vw; }
 h1, h2 {
-  font: italic 900 clamp(44px, 8.5vw, 120px)/.88 var(--display);
+  font: italic 900 clamp(36px, 5.6vw, 78px)/1 var(--display);
   letter-spacing: -.008em;
   text-transform: uppercase;
   margin: 0;
@@ -89,14 +89,14 @@ h1 em { font-size: 1.27em; }
 }
 .section-heading, .project-meta, footer { justify-content: space-between; }
 .section-heading { margin-bottom: 38px; }
-h2 { font-size: clamp(48px, 5.6vw, 86px); padding: .04em .12em .1em 0; }
+h2 { font-size: clamp(30px, 5.6vw, 76px); padding: .04em .12em .1em 0; }
 .work-section h2, .project-arrow {
   background: var(--accent);
   background-clip: text;
   color: transparent;
 }
 .text-link, footer, .timeline-year {
-  font: 700 13px/1.5 ui-monospace, 'Courier New', monospace;
+  font: 700 13px/1.5 var(--body);
   text-transform: uppercase;
   letter-spacing: .055em;
 }
@@ -151,7 +151,7 @@ footer { padding: 28px 0; border-top: 1px solid #06161155; }
   .button { padding: 10px 12px; }
   .hero, .timeline-item { grid-template-columns: 1fr; gap: 20px; }
   .hero { padding-top: 44px; }
-  h1 { font-size: min(16.5vw,100px); }
+  h1 { font-size: min(11.2vw,88px); }
   .hero-lede { margin: 20px 0 0; }
   .portrait-frame { width: min(92%,390px); }
   .section-heading { gap: 12px; margin-bottom: 26px; }
