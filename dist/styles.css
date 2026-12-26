@@ -34,7 +34,7 @@ nav a:hover, .text-link:hover { text-decoration: underline; text-underline-offse
   padding-top: clamp(28px, 4vw, 64px);
 }
 .bio { padding-bottom: 4vw; }
-h1, h2 {
+h1 {
   font: italic 900 clamp(36px, 5.6vw, 78px)/1 var(--display);
   letter-spacing: -.008em;
   text-transform: uppercase;
@@ -89,8 +89,8 @@ h1 em { font-size: 1.27em; }
 }
 .section-heading, .project-meta, footer { justify-content: space-between; }
 .section-heading { margin-bottom: 38px; }
-h2 { font-size: clamp(30px, 5.6vw, 76px); padding: .04em .12em .1em 0; }
-.work-section h2, .project-arrow {
+.section-heading h1 { font-size: clamp(30px, 5.6vw, 76px); padding: .04em .12em .1em 0; }
+.work-section h1, .project-arrow {
   background: var(--accent);
   background-clip: text;
   color: transparent;
@@ -127,10 +127,10 @@ h2 { font-size: clamp(30px, 5.6vw, 76px); padding: .04em .12em .1em 0; }
 }
 .project-image svg { width: 82px; fill: none; stroke: currentColor; stroke-width: 4; stroke-linejoin: round; }
 .project-meta { margin-top: 16px; gap: 8px; }
-h3 { margin: 0; font-size: clamp(21px,1.7vw,25px); line-height: 1.2; }
+h2 { margin: 0; font-size: clamp(21px,1.7vw,25px); line-height: 1.2; }
 .project-arrow { font-size: 26px; line-height: 1.25; flex-shrink: 0; }
 .project-description { color: #d6dfd9; font-size: 16px; margin: .4em 0 0; }
-.project-card:is(:hover, :focus-visible) h3 { color: var(--gold); }
+.project-card:is(:hover, :focus-visible) h2 { color: var(--gold); }
 .experience-section { padding: clamp(50px, 6vw, 88px) 0; }
 .timeline-item { display: grid; grid-template-columns: 26% 1fr; max-width: 1000px; }
 .timeline-year { padding-top: 5px; }
@@ -167,55 +167,14 @@ footer { padding: 28px 0; border-top: 1px solid #06161155; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-.life-section {
-  padding-block: clamp(48px, 6vw, 90px);
-  color: #fcfffa;
-  background: linear-gradient(90deg, #03251f, #081811 47%, #272409);
-}
-.life-section h2, .mission-figure strong {
-  background: var(--accent);
-  background-clip: text;
-  color: transparent;
-}
-.milestones {
-  --rail: clamp(136px, 14vw, 206px);
-  --space: clamp(24px, 3vw, 48px);
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-.milestones li {
-  display: grid;
-  grid-template-columns: var(--rail) minmax(0,1fr);
-  position: relative;
-  scroll-margin-top: 48px;
-}
-.milestones li:not(:last-child)::before {
-  content: '';
-  position: absolute;
-  top: .85rem;
-  left: var(--rail);
-  height: 100%;
-  border-left: 1px solid #ffffff42;
-}
-.milestones li::after {
-  content: '';
-  position: absolute;
-  width: 11px;
-  height: 11px;
-  left: var(--rail);
-  top: .85rem;
-  transform: translate(-50%,-50%) skewX(-15deg);
-  background: var(--gold);
-  box-shadow: 0 0 0 5px #09201a;
-}
-.milestones li:first-child::after { background: #42ebae; }
-.milestones li:not(:last-child) { padding-bottom: clamp(38px, 5vw, 68px); }
-.milestones time { color: #cee3d5; }
-.story { padding-left: var(--space); }
+body { min-height: 100svh; display: flex; flex-direction: column; }
+main { flex: 1; display: grid; grid-template-columns: minmax(0,1fr); }
+nav a[aria-current] { text-decoration: underline; text-underline-offset: .35em; }
+.story { margin-top: 60px; padding-top: 40px; border-top: 1px solid #ffffff42; scroll-margin-top: 20px; }
+.mission-figure strong { background: var(--accent); background-clip: text; color: transparent; }
 .story p { max-width: 66ch; margin: 12px 0 0; color: #d6dfd9; }
-.story h3 { font-size: clamp(22px, 2vw, 30px); }
-.featured-story { display: grid; grid-template-columns: 1.25fr 1fr; align-items: start; gap: var(--space); }
+.story h2 { font-size: clamp(22px, 2vw, 30px); }
+.featured-story { display: grid; grid-template-columns: 1.25fr 1fr; align-items: start; gap: clamp(24px, 3vw, 48px); }
 .story-links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; color: var(--gold); }
 .mission-figure {
   margin: 0;
@@ -242,9 +201,6 @@ footer { padding: 28px 0; border-top: 1px solid #06161155; }
 }
 @media (max-width: 760px) {
   .site-header, nav { gap: clamp(8px, 2.7vw, 18px); }
-  .milestones { --rail: 6px; --space: 26px; }
-  .milestones li { grid-template-columns: 1fr; }
-  .milestones time { padding-left: var(--space); padding-bottom: 9px; }
   .story-links .text-link { text-align: left; }
 }
 @media (max-width: 380px) {
