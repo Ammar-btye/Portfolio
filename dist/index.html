@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>21 | Enter portfolio</title>
+  <link rel="preload" as="image" href="car.svg">
+  <link rel="prefetch" href="portfolio/index.html">
+  <style>
+    body{margin:0;background:black;display:grid;place-items:center;height:100dvh;overflow:hidden}
+    canvas{position:absolute;inset:0;pointer-events:none}
+    a{width:min(94vw,75dvh);height:min(116vw,90dvh);display:grid;align-items:center}
+    img{width:100%;filter:grayscale(1)}
+    a:focus-visible{outline:2px solid white;border-radius:35%}
+  </style>
+</head>
+<body>
+  <a class="helmet" href="portfolio/index.html#flyby" aria-label="Open helmet visor and enter portfolio">
+    <img src="helmet.svg" alt="Racing helmet">
+  </a>
+  <script type="module">
+    import {setup} from './intro.js'
+    setup(document.body,document.querySelector('.helmet'))
+  </script>
+</body>
+</html>
