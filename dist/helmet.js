@@ -77,12 +77,20 @@ export function createHelmet(T) {
   const mirror = new T.MeshMatcapMaterial({side:T.DoubleSide})
   mirror.matcap = texture(1024,1024,(c,w,h)=>{
     const glass = c.createLinearGradient(0,0,w,0)
-    for (const [x,color] of [[0,'#101112'],[.13,'#282b2b'],[.24,'#515555'],[.4,'#575b5a'],[.41,'#393d3d'],[.59,'#393d3d'],[.6,'#575b5a'],[.76,'#515555'],[.87,'#282b2b'],[1,'#101112']]) glass.addColorStop(x,color)
+    const reflections = [
+      [0,'#030806'],[.08,'#084233'],[.13,'#16a786'],[.17,'#176450'],
+      [.28,'#1c3633'],[.29,'#112526'],[.42,'#132023'],[.43,'#0b1316'],
+      [.58,'#101615'],[.68,'#323423'],[.78,'#565231'],[.85,'#c6971e'],
+      [.91,'#554316'],[1,'#0f120d']
+    ]
+    for (const [x,color] of reflections) glass.addColorStop(x,color)
     c.fillStyle=glass
     c.fillRect(0,0,w,h)
     const shade=c.createLinearGradient(0,0,0,h)
     shade.addColorStop(0,'#000000ba')
-    shade.addColorStop(.4,'#ffffff12')
+    shade.addColorStop(.42,'#ffffff30')
+    shade.addColorStop(.49,'#ffffff14')
+    shade.addColorStop(.5,'#00000080')
     shade.addColorStop(1,'#000000b0')
     c.fillStyle=shade
     c.fillRect(0,0,w,h)

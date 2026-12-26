@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1400 300" width="1400" height="300">
+  <title>Number 21 open-wheel race car</title>
+  <desc>Side profile of an emerald and gold single-seater with a carbon floor and a black and white helmet.</desc>
+  <defs>
+    <!-- Highlights follow the changing planes of the bodywork. -->
+    <linearGradient id="finish" gradientUnits="userSpaceOnUse" x1="333" y1="142" x2="860" y2="117">
+      <stop stop-color="#004d42"/><stop offset=".24" stop-color="#019d76"/>
+      <stop offset=".49" stop-color="#06ae86"/><stop offset=".68" stop-color="#57ce70"/>
+      <stop offset=".91" stop-color="#e5da24"/><stop offset="1" stop-color="#ffc904"/>
+    </linearGradient>
+    <linearGradient id="green" x2=".23" y2="1">
+      <stop stop-color="#77ffd9"/><stop offset=".07" stop-color="#13c69c"/>
+      <stop offset=".49" stop-color="#06ae86"/><stop offset=".82" stop-color="#005e50"/>
+      <stop offset="1" stop-color="#00362e"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".12" y2="1">
+      <stop stop-color="#fff8bd"/><stop offset=".12" stop-color="#ffe249"/>
+      <stop offset=".5" stop-color="#ffc904"/><stop offset=".78" stop-color="#d18f00"/>
+      <stop offset="1" stop-color="#755006"/>
+    </linearGradient>
+    <linearGradient id="gloss" x2=".03" y2="1">
+      <stop stop-color="#e2fff8" stop-opacity=".85"/><stop offset=".095" stop-color="#e2fff8" stop-opacity=".21"/>
+      <stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset=".65" stop-color="#07211d" stop-opacity=".05"/>
+      <stop offset=".9" stop-color="#00261f" stop-opacity=".64"/><stop offset="1" stop-color="#000" stop-opacity=".88"/>
+    </linearGradient>
+    <linearGradient id="carbon" x2=".06" y2="1">
+      <stop stop-color="#677272"/><stop offset=".08" stop-color="#354443"/><stop offset=".31" stop-color="#1c292a"/>
+      <stop offset=".55" stop-color="#111b1c"/><stop offset="1" stop-color="#030606"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".14" y2="1">
+      <stop stop-color="#e5f8f5"/><stop offset=".18" stop-color="#657071"/><stop offset=".48" stop-color="#10181c"/>
+      <stop offset=".75" stop-color="#414c4c"/><stop offset="1" stop-color="#090d10"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#d7e9e9"/><stop offset=".4" stop-color="#596465"/><stop offset=".66" stop-color="#172023"/><stop offset="1" stop-color="#495359"/>
+    </linearGradient>
+    <radialGradient id="rubber">
+      <stop offset=".55" stop-color="#090b0b"/><stop offset=".64" stop-color="#090d0e"/><stop offset=".69" stop-color="#1c2224"/>
+      <stop offset=".84" stop-color="#0b0f11"/><stop offset=".932" stop-color="#171c1e"/><stop offset="1" stop-color="#050708"/>
+    </radialGradient>
+    <linearGradient id="tyreLight" x2=".25" y2="1">
+      <stop stop-color="#f0ffff" stop-opacity=".28"/><stop offset=".34" stop-color="#fff" stop-opacity=".01"/>
+      <stop offset=".59" stop-color="#030609" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".85"/>
+    </linearGradient>
+    <radialGradient id="hub" cx=".42" cy=".29" r=".72">
+      <stop stop-color="#495354"/><stop offset=".52" stop-color="#20292a"/><stop offset="1" stop-color="#090f10"/>
+    </radialGradient>
+    <radialGradient id="shade">
+      <stop stop-opacity=".88"/><stop offset=".72" stop-opacity=".6"/><stop offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <path fill="#bddbd2" fill-opacity=".14" d="M0 0h3v2H0zM3 3h3v2H3z"/>
+    </pattern>
+    <g id="lug">
+      <path d="M-1.6-53L1-53 4-42 1-42Z" fill="#020506"/>
+      <path d="M1-53L4-42" stroke="#76817f" stroke-width=".75"/>
+    </g>
+    <g id="fins">
+      <use xlink:href="#lug"/><use xlink:href="#lug" transform="rotate(10)"/>
+      <use xlink:href="#lug" transform="rotate(20)"/><use xlink:href="#lug" transform="rotate(30)"/>
+      <use xlink:href="#lug" transform="rotate(40)"/><use xlink:href="#lug" transform="rotate(50)"/>
+    </g>
+    <g id="wheel">
+      <circle r="95" fill="url(#rubber)" stroke="url(#rim)" stroke-width="1.5"/>
+      <circle r="94" fill="url(#tyreLight)"/>
+      <g fill="none">
+        <circle r="91" stroke="#111517" stroke-width="2"/>
+        <circle r="86" stroke="#a3acac" stroke-opacity=".25" stroke-width="3" stroke-dasharray=".55 1.45"/>
+        <circle r="80" stroke="#ffcf25" stroke-width="2.3"/>
+        <circle r="76" stroke="#fed546" stroke-width="1.2" stroke-dasharray="17 4 3 4 37 174"/>
+        <circle r="71" stroke="#a0a7a9" stroke-width="2" stroke-dasharray="1 4 1 4 1 101" opacity=".6"/>
+        <circle r="66" stroke="#454a4a" stroke-width=".7"/>
+      </g>
+      <circle r="61.5" fill="#060909" stroke="url(#rim)" stroke-width="1.6"/>
+      <circle r="57" fill="url(#hub)" stroke="#444f50" stroke-width="1.5"/>
+      <use xlink:href="#fins"/><use xlink:href="#fins" transform="rotate(60)"/>
+      <use xlink:href="#fins" transform="rotate(120)"/><use xlink:href="#fins" transform="rotate(180)"/>
+      <use xlink:href="#fins" transform="rotate(240)"/><use xlink:href="#fins" transform="rotate(300)"/>
+      <circle r="38" stroke="url(#rim)" fill="#12191b"/>
+      <circle r="35" fill="url(#hub)"/>
+      <circle r="31" fill="none" stroke="#6f8382" stroke-dasharray="8 3 1 36.69" stroke-width="1.5"/>
+      <circle r="25" fill="#050708" stroke="#343d3e"/>
+      <circle r="18" fill="url(#metal)" stroke="#303738"/>
+      <path d="M-14 0L-7-12H7L14 0 7 12H-7Z" fill="#161c1e" stroke="url(#rim)" stroke-width="2"/>
+      <circle r="8" fill="#0d1212" stroke="#dcad2a" stroke-width="2.5"/>
+      <circle r="4" fill="#010303"/>
+    </g>
+    <path id="cowling" d="M225 155Q419 104 546 42L581 36 616 38Q630 53 643 85L689 114 754 119 765 201 360 236 258 213Z"/>
+    <path id="pod" d="M285 222Q451 192 568 142C632 115 713 119 788 129L760 167Q659 184 558 217C499 238 386 236 308 232Z"/>
+    <path id="fin" d="M0 0 12-3 2 13-10 16Z"/>
+  </defs>
+
+  <ellipse fill="url(#shade)" cx="699" cy="280" rx="693" ry="18"/>
+  <ellipse fill="url(#shade)" cx="213" cy="286" rx="173" ry="12"/>
+  <ellipse fill="url(#shade)" cx="1111" cy="286" rx="169" ry="12"/>
+
+  <!-- Rear crash structure, beam wing and cantilever. -->
+  <path fill="url(#metal)" d="M21 204L131 188 276 172 335 244 174 269 52 245Z"/>
+  <path fill="#090c0f" d="M12 180L139 218 116 241 28 212ZM8 166L139 197 141 207 32 190Z"/>
+  <path stroke="#81a4a5" stroke-width="1.5" d="M9 166L129 193M13 180L121 210"/>
+  <path fill="url(#carbon)" stroke="#516562" d="M22 138L84 135 138 167 130 179 26 157Z"/>
+  <path fill="url(#metal)" d="M33 146L38 152H127L127 147Z"/>
+  <path fill="url(#carbon)" stroke="#3b5250" d="M88 56L114 55Q102 143 176 187L143 202 99 169Z"/>
+  <path fill="#06090a" d="M49 68L74 91Q56 162 92 197L75 190Z"/>
+  <path fill="#ffc904" d="M26 211L42 218 44 227 28 222Z"/>
+
+  <!-- Rear wing with painted endplate. -->
+  <path fill="url(#carbon)" stroke="#8fafaa" d="M11 45L162 41 155 61 138 130Q134 140 112 139L34 126Q14 120 11 90Z"/>
+  <path fill="url(#green)" d="M12 46L157 42 149 64Q143 84 106 90L20 104Q12 90 12 46Z"/>
+  <path fill="#e6fff7" d="M12 46L156 42 154 45 14 49Z"/>
+  <path fill="#fff" d="M16 97Q111 88 146 66Q129 85 85 92L18 104Z"/>
+  <path fill="url(#gold)" d="M20 108Q108 96 141 79L136 91 27 114Z"/>
+  <path fill="#0a473a" d="M32 54L44 53 32 89 22 91ZM51 53L63 52 52 86 40 88ZM70 52L82 51 71 83 59 85Z"/>
+  <path fill="url(#carbon)" d="M36 35L95 34 101 41 40 43Z"/>
+  <path fill="#d4fff3" d="M36 35L95 34 94 36 38 37Z"/>
+
+  <!-- Belly, suspension and floor. -->
+  <path fill="url(#carbon)" stroke="#5c706e" d="M167 183L423 147 667 132 848 113Q1008 137 1145 179L1274 218 1379 249 1383 265 1285 269Q1108 208 1034 205L961 212 901 243 833 263 351 269 244 233Z"/>
+  <path fill="#050809" d="M797 223L1058 167 1121 186 929 234 852 257Z"/>
+  <path fill="url(#metal)" d="M842 201L1119 182 1114 190 844 215ZM886 242L1123 207 1118 214 919 252Z"/>
+  <path fill="#090e0f" d="M860 169L915 223 931 222 890 169Z"/>
+  <path fill="#243130" d="M975 150L1034 219 1029 226 967 150Z"/>
+  <path fill="url(#carbon)" stroke="#667975" d="M311 235L385 242 718 236 818 217 864 207 917 211 968 261 967 272 913 275 594 273 341 276 326 269Z"/>
+  <path fill="url(#weave)" d="M316 235L600 247 855 207 915 210 948 261 334 268Z"/>
+  <path fill="#04090a" d="M321 255L484 257 644 246 773 250 949 259 969 271 353 276 328 270Z"/>
+  <path fill="#63c9a9" d="M332 265L680 259 842 263 948 261 952 264 340 268Z"/>
+  <path fill="#465452" d="M338 275L967 272 964 275 356 279Z"/>
+
+  <!-- Airbox, roll hoop and rear bodywork. -->
+  <path fill="#121a19" d="M242 141L389 91 553 39 588 35 587 65 330 139Z"/>
+  <use xlink:href="#cowling" fill="url(#green)" stroke="#8fead1" stroke-width="1.6"/>
+  <use xlink:href="#cowling" fill="url(#gloss)"/>
+  <path fill="#effffb" d="M281 157L503 85Q567 66 629 68L640 87Q593 73 502 95L284 171Z"/>
+  <path fill="url(#gold)" d="M277 173L500 97Q584 76 641 91Q571 83 484 117L287 194Z"/>
+  <path fill="#081d1d" d="M273 209L534 110Q581 92 648 95L681 126 332 230 256 221Z"/>
+  <path fill="url(#weave)" d="M273 209L534 110Q581 92 648 95L681 126 332 230 256 221Z"/>
+  <path fill="url(#carbon)" d="M414 112L524 53 552 41 452 103Z"/>
+  <path fill="#00b78c" d="M523 53L558 37 574 38 557 41 501 67Z"/>
+  <path fill="#101718" d="M575 38V24L593 24 596 42Z"/>
+  <path fill="url(#metal)" stroke="#73918c" d="M559 14L607 14 613 17 613 25 567 26 556 21Z"/>
+  <path fill="#ffc904" d="M558 18H611V22H561Z"/>
+  <path fill="#202829" d="M602 15H611V24H602Z"/>
+  <path fill="url(#green)" stroke="#75e5c6" d="M538 50L576 31 617 30 636 77 613 85Z"/>
+  <path fill="#030707" stroke="#abc8b7" d="M608 35Q620 27 623 39L630 62Q628 68 620 65L607 43Z"/>
+  <path fill="#0c5445" d="M558 46L596 37 609 63Z"/>
+  <path fill="#0c1b1b" d="M420 156L493 132 631 99 581 141Z"/>
+  <g fill="#020606" stroke="#3a514f" stroke-width="1">
+    <use xlink:href="#fin" x="492" y="132"/><use xlink:href="#fin" x="510" y="127"/>
+    <use xlink:href="#fin" x="528" y="122"/><use xlink:href="#fin" x="546" y="117"/>
+    <use xlink:href="#fin" x="564" y="112"/><use xlink:href="#fin" x="582" y="107"/>
+    <use xlink:href="#fin" x="600" y="102"/>
+  </g>
+
+  <!-- Cockpit, driver and halo. -->
+  <path fill="#030708" d="M619 85L672 89 741 99 776 81 808 114 649 146Z"/>
+  <path fill="url(#metal)" stroke="#7d8c8c" stroke-width="1.3" d="M661 110Q654 61 689 58Q718 57 725 91L730 107 700 122Z"/>
+  <path fill="#f7f9f6" d="M665 76Q677 52 707 63L715 71Q696 65 683 80L676 105 665 103Z"/>
+  <path fill="#151a1c" d="M675 71L682 65Q697 57 707 63L711 66Q692 60 680 79Z"/>
+  <path fill="#050d10" stroke="#829293" stroke-width="1.3" d="M685 78L720 75 726 90 686 93Z"/>
+  <path fill="#accbcb" d="M691 80L718 78 721 81 691 85Z"/>
+  <path fill="#ffc904" d="M675 99L727 95 728 98 690 102Z"/>
+  <path fill="#37524e" d="M619 95L644 88 704 105 747 108 775 96 773 129 660 132Z"/>
+  <path fill="none" stroke="url(#metal)" stroke-width="12" stroke-linejoin="round" d="M629 96L650 59Q656 50 672 49L735 48Q746 49 750 59L776 112"/>
+  <path fill="none" stroke="#b8d5cf" stroke-width="1.6" d="M634 77L646 56Q653 44 672 43L736 42Q751 43 755 57L778 101"/>
+  <path fill="#0d1717" d="M620 69L670 49 641 93 635 104Z"/>
+  <path fill="url(#green)" d="M619 66L646 64 635 84 620 82Z"/>
+  <path fill="#fafcfe" d="M643 55Q648 46 663 44L695 44 692 48Q660 46 643 60Z"/>
+
+  <!-- Front crash structure and tapered nose. -->
+  <path fill="url(#gold)" stroke="#ffec8e" stroke-width="1.4" d="M743 115L772 107Q863 94 977 124L1136 168 1291 217 1372 243 1384 252 1364 256 1144 194 895 160 786 168Z"/>
+  <path fill="#0d1718" d="M800 136Q922 111 1080 157L1293 223 1301 232 993 166 823 176Z"/>
+  <path fill="#fff6dc" d="M757 120Q893 82 1111 168L993 139Q853 108 782 135Z"/>
+  <path fill="url(#green)" d="M832 129L998 151 1016 164 883 152Z"/>
+  <path fill="#020808" d="M815 154L1030 175 1034 183 863 178Z"/>
+  <path fill="none" stroke="#d7f6ef" stroke-width="1.8" d="M873 153L959 165 1027 173"/>
+  <path stroke="#252913" stroke-width="1.5" fill="none" d="M878 107L886 120 868 145 869 179M905 111L914 123 897 144 898 175"/>
+  <path fill="#0e1619" d="M893 85L896 113 901 112 895 86Z"/>
+  <path fill="#b8cfcc" d="M894 90L890 59 892 60 895 87Z"/>
+  <path fill="url(#metal)" d="M888 107L902 106 914 112 892 112Z"/>
+
+  <!-- Sidepod and sculpted undercut. -->
+  <path fill="url(#carbon)" d="M311 213Q507 201 685 124L838 115 897 158 925 200Q865 190 802 221L720 254 357 247 314 235Z"/>
+  <path fill="url(#weave)" d="M352 228L775 159 868 177 796 226 740 244 436 244Z"/>
+  <path fill="url(#finish)" d="M593 130L626 93Q722 117 765 103L824 104 864 124 805 163Z"/>
+  <path fill="#d4f3e5" d="M614 109L626 94Q713 116 776 102L777 105Q688 124 629 100Z"/>
+  <use xlink:href="#pod" fill="url(#finish)"/>
+  <use xlink:href="#pod" fill="url(#gloss)"/>
+  <path fill="#ecfff8" d="M306 211Q415 196 564 138Q616 116 707 120Q630 121 570 145Q385 213 306 216Z"/>
+  <path fill="#1ce3a5" d="M320 221L461 185 381 213Z"/>
+  <path fill="#fafefb" d="M343 240Q467 241 541 221L753 167 702 187Q516 248 432 245Z"/>
+  <path fill="url(#gold)" d="M464 249Q561 232 657 205L792 162 813 166 668 210Q554 242 464 249Z"/>
+  <path fill="#040908" d="M650 231L775 193 852 175 797 205 705 238Z"/>
+  <path fill="#25403b" d="M591 251L744 231 700 248Z"/>
+  <path fill="url(#gold)" d="M708 120Q764 112 813 122L846 145Q787 134 787 143L793 159 723 181 761 147Z"/>
+  <path fill="#0b1315" stroke="#f9cd39" stroke-width="2" d="M741 134Q786 125 834 142L797 156 774 156Z"/>
+  <path fill="#485252" d="M755 136Q790 132 817 142L771 139Z"/>
+  <path fill="#11181a" d="M792 148L868 143 915 173 864 177 810 163Z"/>
+  <path fill="#f1f5e7" d="M799 153L862 149 881 158 834 156Z"/>
+  <path fill="url(#gold)" d="M802 166L862 160 930 179 907 184 859 168 809 171Z"/>
+  <path fill="none" stroke="#93a49e" stroke-width="2" d="M681 201L693 230 755 231 830 205"/>
+  <path fill="url(#carbon)" stroke="#49645f" d="M758 255Q832 178 873 187L929 203 952 260 874 256Z"/>
+  <path fill="#070d0e" d="M791 250L846 207 881 197 895 203 856 211Z"/>
+  <path fill="#966f0a" d="M831 248L878 212 899 211 869 222Z"/>
+  <path fill="#ffcf16" d="M848 251L888 221 908 224 875 231Z"/>
+  <path fill="url(#carbon)" d="M758 111L760 85 733 81 735 77 794 78 796 87 772 88 770 109Z"/>
+  <path fill="url(#gold)" d="M758 77Q761 68 770 69L802 71 805 86 766 86Z"/>
+  <path fill="#151e1d" d="M799 73L806 74 807 86 799 84Z"/>
+
+  <!-- Painted race number in custom cut shapes. -->
+  <g transform="translate(563 151) skewX(-18) rotate(-6) scale(.94)" stroke-linejoin="round" stroke="#034437" stroke-width="4.5" paint-order="stroke" fill="#fff">
+    <path d="M1 0H53L61 7V24L53 31 20 35 19 39H59L57 51H0V28L8 22 43 18 44 12H0Z"/>
+    <path d="M67 7L82 0H100V51H82V15L67 19Z"/>
+  </g>
+
+  <!-- Front wing and multi-plane endplate. -->
+  <path fill="url(#carbon)" stroke="#59716b" stroke-width="1.5" d="M1202 261L1215 229 1240 196 1311 222 1380 249 1392 272 1387 279 1194 280Z"/>
+  <path fill="url(#metal)" d="M1197 274Q1289 269 1388 270L1392 281 1201 283Z"/>
+  <path fill="#0c1313" d="M1200 261L1271 252 1385 263 1389 271 1202 275Z"/>
+  <path fill="url(#gold)" d="M1222 225L1240 198 1297 217 1365 244 1378 256Q1291 221 1222 225Z"/>
+  <path fill="url(#green)" d="M1213 241L1225 228Q1285 222 1378 259Q1299 235 1213 241Z"/>
+  <path fill="#f5fffc" d="M1208 252L1212 244Q1269 237 1337 250L1286 246Z"/>
+  <path fill="#996906" d="M1222 261L1268 252 1360 259 1383 266Z"/>
+  <path fill="#f9ce2a" d="M1198 278L1389 275 1390 278 1201 281Z"/>
+
+  <use xlink:href="#wheel" x="214" y="191"/>
+  <use xlink:href="#wheel" x="1112" y="191"/>
+</svg>

@@ -1,0 +1,3 @@
+# Keep original personal uploads outside the public site and source control.
+*
+!.gitignore

@@ -4,79 +4,71 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Syed Ammar Hassan’s software projects and data analytics experience." />
-    <title>Sayed Ammar Hassan — Portfolio</title>
+    <title>Syed Ammar Hassan — Portfolio</title>
+    <link rel="preload" href="../graduation.jpg" as="image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@1,800;1,900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../theme.css" />
     <link rel="stylesheet" href="../styles.css" />
+    <script type="module" src="../portrait.js"></script>
   </head>
-  <body>
-    <div class="flyby" aria-hidden="true" hidden>
-      <div class="lane"><div class="sprint"><img src="../car.svg" alt=""></div></div>
-    </div>
-    <script>
-      if (location.hash === '#flyby') {
-        history.replaceState(null, '', location.pathname)
-        const overlay = document.querySelector('.flyby')
-        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-          overlay.hidden = false
-          overlay.onanimationend = () => overlay.remove()
-          setTimeout(() => overlay.remove(), 2500)
-        }
-      }
-    </script>
+  <body id="top">
     <header class="site-header">
       <nav aria-label="Primary">
         <a href="#top">About</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
+        <a href="#life">Life</a>
       </nav>
-      <a class="button button-small" href="../resume.pdf">Résumé ↗</a>
+      <a class="button" href="../resume.pdf">Résumé ↗</a>
     </header>
-    <main id="top">
+    <main>
       <section class="hero section-shell">
-        <div>
+        <div class="bio">
           <h1>Syed Ammar<br><em>Hassan</em></h1>
           <p class="hero-lede">I study computer science at the University of Central Florida, specializing in data analytics. My projects range from analyzing ride prices to building a live race engineer for F1 25.</p>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <strong>21</strong>
-          <img src="../car.svg" alt="">
+        <div class="hero-visual">
+          <div class="portrait-frame" tabindex="0" role="img" aria-label="Syed Ammar Hassan in his graduation cap and gown. Hover, tap or use the arrow keys to reveal one area at a time.">
+            <svg class="portrait-source" viewBox="180 280 2460 2619" aria-hidden="true">
+              <defs>
+                <path id="portrait" d="M238 2890 Q267 2850 268 2850 Q260 2675 370 2480 Q430 2280 560 2260 L670 2220 Q760 2150 885 2082 L1048 1919 L1055 1907 L1050 1850 Q1000 1780 976 1695 Q910 1720 920 1640 Q920 1590 886 1560 Q863 1540 871 1445 Q878 1412 913 1423 L500 1007 L1378 335 L2090 1062 Q2160 1080 2145 1170 L2122 1357 Q2152 1405 2120 1470 L2155 1832 Q2080 1845 2008 1820 Q2038 1690 2075 1470 Q2070 1400 2100 1357 L2106 1187 L1805 1390 Q1828 1412 1828 1514 Q1800 1580 1780 1653 Q1760 1704 1700 1681 Q1673 1770 1665 1795 L1663 1857 Q1749 1862 1747 1906 L1780 1980 Q1830 2040 1900 2064 L2060 2177 Q2150 2214 2187 2271 L2370 2375 Q2475 2425 2552 2810 L2592 2890Z"/>
+                <clipPath id="graduate"><use href="#portrait"/></clipPath>
+              </defs>
+              <image href="../graduation.jpg" width="2592" height="3888" clip-path="url(#graduate)"/>
+              <use href="#portrait" fill="none" stroke="white" stroke-width="17" stroke-linejoin="round"/>
+            </svg>
+          </div>
         </div>
       </section>
-      <section id="projects" class="section-shell work-section">
-        <div class="section-heading"><h2>Projects</h2><a class="text-link" href="https://github.com/Ammar-btye?tab=repositories">All repositories ↗</a></div>
-        <div class="project-grid">
-      <a class="project-card" href="https://github.com/Ammar-btye/APEXAI">
-        <div class="project-image gradient-lime"><svg aria-hidden="true" viewBox="0 0 100 100"><path d="M8 70 50 18 92 70 50 53Z M30 76 50 68 70 76"/></svg></div>
-        <div class="project-meta"><h3>ApexAI</h3><span class="project-arrow">↗</span></div>
-        <p class="project-description">A live race engineer for F1 25 that compares laps and suggests setup changes.</p>
-      </a>
-      <a class="project-card" href="https://github.com/Ammar-btye/Project-Understanding-How-Different-Passengers-Respond-to-Price">
-        <div class="project-image gradient-blue"><svg aria-hidden="true" viewBox="0 0 100 100"><path d="M12 82H90 M22 70V51 M42 70V39 M62 70V49 M82 70V22 M18 36 42 23 62 32 86 10"/></svg></div>
-        <div class="project-meta"><h3>Passenger Price Response</h3><span class="project-arrow">↗</span></div>
-        <p class="project-description">SQL and Excel analysis of how Jeeny riders respond to fare changes.</p>
-      </a>
-      <a class="project-card" href="https://github.com/Ammar-btye/E-Commerce-Gaming-Website">
-        <div class="project-image gradient-coral"><svg aria-hidden="true" viewBox="0 0 100 100"><path d="M25 30Q50 36 75 30Q88 30 92 72Q90 88 68 63H32Q10 88 8 72Q12 30 25 30Z M23 47H39 M31 39V55 M65 50h1 M74 43h1"/></svg></div>
-        <div class="project-meta"><h3>Gaming Store</h3><span class="project-arrow">↗</span></div>
-        <p class="project-description">A gaming hardware storefront with customer accounts, checkout and admin tools.</p>
-      </a>
-      <a class="project-card" href="https://github.com/Ammar-btye/SpotTheDOT">
-        <div class="project-image gradient-blue"><svg aria-hidden="true" viewBox="0 0 100 100"><path d="M50 12a38 38 0 1 0 .1 0 M50 25a25 25 0 1 0 .1 0 M50 42a8 8 0 1 0 .1 0"/></svg></div>
-        <div class="project-meta"><h3>SpotTheDOT</h3><span class="project-arrow">↗</span></div>
-        <p class="project-description">Explore the SpotTheDOT source on GitHub.</p>
-      </a>
-      <a class="project-card" href="https://github.com/Ammar-btye/forge">
-        <div class="project-image gradient-coral"><svg aria-hidden="true" viewBox="0 0 100 100"><path d="M12 30 50 10 88 30 50 50Z M12 50 50 70 88 50 M12 70 50 90 88 70"/></svg></div>
-        <div class="project-meta"><h3>Forge</h3><span class="project-arrow">↗</span></div>
-        <p class="project-description">The Knight Hacks monorepo for its community applications.</p>
-      </a>
-      <a class="project-card" href="https://github.com/Ammar-btye/Portfolio">
-        <div class="project-image gradient-lime"><svg aria-hidden="true" viewBox="0 0 100 100"><path d="M30 28 8 50 30 72 M70 28 92 50 70 72 M60 14 40 86"/></svg></div>
-        <div class="project-meta"><h3>Portfolio</h3><span class="project-arrow">↗</span></div>
-        <p class="project-description">The HTML and CSS behind this website.</p>
-      </a>
+      <section id="projects" class="work-section">
+        <div class="section-shell">
+          <div class="section-heading"><h2>Projects</h2><a class="text-link" href="https://github.com/Ammar-btye?tab=repositories">All repositories ↗</a></div>
+          <div class="project-grid">
+            <a class="project-card" href="https://github.com/Ammar-btye/APEXAI">
+              <div class="project-image"><svg aria-hidden="true" viewBox="0 0 100 100"><path d="M8 70 50 18 92 70 50 53Z M30 76 50 68 70 76"/></svg></div>
+              <div class="project-meta"><h3>ApexAI</h3><span class="project-arrow">↗</span></div>
+              <p class="project-description">A live race engineer for F1 25 that compares laps and suggests setup changes.</p>
+            </a>
+            <a class="project-card" href="https://github.com/Ammar-btye/Project-Understanding-How-Different-Passengers-Respond-to-Price">
+              <div class="project-image"><svg aria-hidden="true" viewBox="0 0 100 100"><path d="M12 82H90 M22 70V51 M42 70V39 M62 70V49 M82 70V22 M18 36 42 23 62 32 86 10"/></svg></div>
+              <div class="project-meta"><h3>Passenger Price Response</h3><span class="project-arrow">↗</span></div>
+              <p class="project-description">SQL and Excel analysis of how Jeeny riders respond to fare changes.</p>
+            </a>
+            <a class="project-card" href="https://github.com/Ammar-btye/E-Commerce-Gaming-Website">
+              <div class="project-image"><svg aria-hidden="true" viewBox="0 0 100 100"><path d="M25 30Q50 36 75 30Q88 30 92 72Q90 88 68 63H32Q10 88 8 72Q12 30 25 30Z M23 47H39 M31 39V55 M65 50h1 M74 43h1"/></svg></div>
+              <div class="project-meta"><h3>Gaming Store</h3><span class="project-arrow">↗</span></div>
+              <p class="project-description">A gaming hardware storefront with customer accounts, checkout and admin tools.</p>
+            </a>
+            <a class="project-card" href="#spotlight">
+              <div class="project-image"><svg aria-hidden="true" viewBox="0 0 100 100">
+                <path d="M17 43 28 29H75L86 39 80 53H24Z M35 29V20H61V29 M65 40H76 M28 53 40 65 30 85 M42 53 52 65 50 81 M70 53 60 65 71 85 M80 53 73 65 84 81 M23 85H34 M67 85H76"/>
+              </svg></div>
+              <div class="project-meta"><h3>SPOTlight</h3><span class="project-arrow" aria-hidden="true">↓</span></div>
+              <p class="project-description">Replay Spot the robot dog’s patrols and find failed checks in missions marked complete.</p>
+            </a>
+          </div>
         </div>
       </section>
       <section id="experience" class="section-shell experience-section">
@@ -92,7 +84,51 @@
           </article>
         </div>
       </section>
+      <section id="life" class="life-section" aria-labelledby="life-heading">
+        <div class="section-shell">
+          <div class="section-heading"><h2 id="life-heading">My life</h2></div>
+          <!-- New milestones go first, one story per list item. -->
+          <ol class="milestones">
+            <li id="spotlight">
+              <time class="timeline-year" datetime="2026-10-09">Oct 9–11, 2026</time>
+              <article class="story featured-story">
+                <div class="story-copy">
+                  <h3>Building SPOTlight at Knight Hacks IX</h3>
+                  <p>Our project was about a robot dog, but the four of us posed for a team photo with a dragon. Someone had sketched it on our whiteboard in Orlando and written “Leonard” beside it.</p>
+                  <p>At Knight Hacks, we spotted a problem in NextEra’s simulated inspection data. Spot could finish a patrol and still miss a check. We built SPOTlight so operators could replay the route and see what went wrong.</p>
+                  <p>I connected the dashboard to the backend and made it possible to resolve an alert, then reopen it without losing the operator’s notes.</p>
+                  <div class="story-links">
+                    <a class="text-link" href="https://devpost.com/software/spotlightdog">View on Devpost ↗</a>
+                    <a class="text-link" href="https://github.com/Ammar-btye/SpotTheDOT">GitHub ↗</a>
+                    <a class="text-link" href="https://github.com/JylerTackson/SPOTLight/pull/6">My contribution ↗</a>
+                  </div>
+                </div>
+                <figure class="mission-figure">
+                  <span class="timeline-year">Simulated patrols</span>
+                  <strong>21 <span>/ 26</span></strong>
+                  <div class="mission-bars" aria-hidden="true"></div>
+                  <figcaption>Completed patrols with at least one failed check</figcaption>
+                </figure>
+              </article>
+            </li>
+            <li>
+              <time class="timeline-year" datetime="2026-07">Summer 2026</time>
+              <article class="story">
+                <h3>How riders respond to prices</h3>
+                <p>At Jeeny, I followed the steps between seeing a fare and booking a ride. I used SQL to compare how different groups of riders responded to a price change, then mapped those patterns in Excel for the pricing team.</p>
+              </article>
+            </li>
+            <li>
+              <time class="timeline-year" datetime="2025">Class of 2025</time>
+              <article class="story">
+                <h3>From graduation to UCF</h3>
+                <p>The green in this portfolio comes from my graduation stole. The gold comes from the University of Central Florida, where I’m studying computer science with a focus on data analytics.</p>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
     </main>
-    <footer class="footer section-shell"><span>© 2026 Sayed Ammar Hassan</span><a class="text-link" href="#top">Back to top ↑</a></footer>
+    <footer class="footer section-shell"><span>© 2026 Syed Ammar Hassan</span><a class="text-link" href="#top">Back to top ↑</a></footer>
   </body>
 </html>

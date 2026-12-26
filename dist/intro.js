@@ -27,23 +27,23 @@ function ease(t) {
   return t*t*(3-2*t)
 }
 
-export function setup(dialog, button) {
-  const renderer = new THREE.WebGLRenderer({antialias:true})
+export function setup(stage, button) {
+  const renderer = new THREE.WebGLRenderer({antialias:true,alpha:true})
   const canvas = renderer.domElement
   const scene = new THREE.Scene()
   scene.environment = studio()
   const helmet = createHelmet(THREE)
   const camera = new THREE.PerspectiveCamera(34,1,.02,50)
   scene.add(helmet.group, new THREE.HemisphereLight(0xffffff,0x888899,1.25))
-  for (const [x,y,z,power] of [[-4,5,4,2],[3,2,-3,4],[4,0,2,.55]]) {
-    const light = new THREE.DirectionalLight(0xffffff,power)
+  for (const [x,y,z,power,color] of [[-4,5,4,2,0xffffff],[3,1,-2,5,0xffd438],[-3,1,-2,5,0x06ce9b],[4,0,2,.55,0xffffff]]) {
+    const light = new THREE.DirectionalLight(color,power)
     light.position.set(x,y,z)
     scene.add(light)
   }
   let distance, frame, start, yaw = 0, pitch = 0
   const motion = matchMedia('(prefers-reduced-motion: reduce)')
   function resize() {
-    const w = dialog.clientWidth, h = dialog.clientHeight
+    const w = stage.clientWidth, h = stage.clientHeight
     camera.aspect = w/h
     camera.updateProjectionMatrix()
     // Reserve clearance for the curved visor and pointer-driven tilt.
@@ -55,21 +55,20 @@ export function setup(dialog, button) {
   window.addEventListener('resize',resize)
   button.onpointermove = e => {
     if (motion.matches || start) return
-    const rect = button.getBoundingClientRect()
-    yaw = ((e.clientX-rect.left)/rect.width-.5)*.85
-    pitch = ((e.clientY-rect.top)/rect.height-.5)*.32
+    const rect = stage.getBoundingClientRect()
+    yaw = THREE.MathUtils.clamp(((e.clientX-rect.left)/rect.width-.5)*.85,-.44,.44)
+    pitch = THREE.MathUtils.clamp(((e.clientY-rect.top)/rect.height-.5)*.32,-.16,.16)
   }
   button.onpointerleave = () => {yaw = 0; pitch = 0}
   function draw(now) {
     const elapsed = start ? Math.max(0,(now-start)/1000) : 0
-    if (elapsed < .82) {
+    if (elapsed < .69) {
       const g = helmet.group
       const idle = motion.matches ? 0 : Math.sin(now*.0008)*.045
       g.rotation.y += ((start ? 0 : yaw+idle)-g.rotation.y)*.12
       g.rotation.x += ((start ? 0 : pitch)-g.rotation.x)*.12
       helmet.open(ease(elapsed/.68))
       camera.position.set(0,-.12,distance)
-      canvas.style.opacity = 1-ease((elapsed-.64)/.18)
       renderer.render(scene,camera)
     } else {
       return location.assign(button.href)
@@ -77,8 +76,8 @@ export function setup(dialog, button) {
     frame = requestAnimationFrame(draw)
   }
   draw(performance.now())
-  button.querySelector('img').hidden = true
-  dialog.prepend(canvas)
+  stage.querySelector('img').hidden = true
+  stage.prepend(canvas)
   button.onclick = event => {
     if (motion.matches || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
     event.preventDefault()
@@ -87,7 +86,7 @@ export function setup(dialog, button) {
   canvas.onwebglcontextlost = () => {
     cancelAnimationFrame(frame)
     button.onclick = null
-    button.querySelector('img').hidden = false
+    stage.querySelector('img').hidden = false
     canvas.remove()
     if (start) location.assign(button.href)
   }

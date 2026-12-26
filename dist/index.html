@@ -3,24 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>21 | Enter portfolio</title>
-  <link rel="preload" as="image" href="car.svg">
+  <title>21 · Syed Ammar Hassan</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="entrance.css">
   <link rel="prefetch" href="portfolio/index.html">
-  <style>
-    body{margin:0;background:black;display:grid;place-items:center;height:100dvh;overflow:hidden}
-    canvas{position:absolute;inset:0;pointer-events:none}
-    a{width:min(94vw,75dvh);height:min(116vw,90dvh);display:grid;align-items:center}
-    img{width:100%;filter:grayscale(1)}
-    a:focus-visible{outline:2px solid white;border-radius:35%}
-  </style>
 </head>
 <body>
-  <a class="helmet" href="portfolio/index.html#flyby" aria-label="Open helmet visor and enter portfolio">
-    <img src="helmet.svg" alt="Racing helmet">
-  </a>
+  <main>
+    <a class="entry" href="portfolio/index.html" aria-label="Open helmet visor and enter Syed Ammar Hassan’s portfolio">
+      <span class="helmet">
+        <img src="helmet.svg" alt="Black and white racing helmet">
+      </span>
+      <img class="car" src="grid-car.svg" width="1400" height="300" alt="Green and gold number 21 Formula 1 car">
+      <span class="enter">Enter portfolio
+        <svg aria-hidden="true" width="26" height="16" viewBox="0 0 26 16">
+          <path d="M0 8h24m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </span>
+    </a>
+  </main>
   <script type="module">
     import {setup} from './intro.js'
-    setup(document.body,document.querySelector('.helmet'))
+    setup(document.querySelector('.helmet'), document.querySelector('.entry'))
   </script>
 </body>
 </html>

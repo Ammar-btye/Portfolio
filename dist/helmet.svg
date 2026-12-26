@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
 <defs>
- <radialGradient id="shell" cx=".38" cy=".2" r=".78"><stop stop-color="#ff7663"/><stop offset=".32" stop-color="#ff3122"/><stop offset=".7" stop-color="#bc0010"/><stop offset="1" stop-color="#380008"/></radialGradient>
- <linearGradient id="glass" x2=".15" y2="1"><stop stop-color="#02040a"/><stop offset=".27" stop-color="#344050"/><stop offset=".35" stop-color="#798da0"/><stop offset=".37" stop-color="#212936"/><stop offset=".65" stop-color="#050710"/><stop offset="1" stop-color="#551623"/></linearGradient>
+ <radialGradient id="shell" cx=".38" cy=".2" r=".78"><stop stop-color="#515859"/><stop offset=".32" stop-color="#222727"/><stop offset=".7" stop-color="#0b1512"/><stop offset="1" stop-color="#030403"/></radialGradient>
+ <linearGradient id="glass" x2=".15" y2="1"><stop stop-color="#02040a"/><stop offset=".27" stop-color="#344050"/><stop offset=".35" stop-color="#798da0"/><stop offset=".37" stop-color="#212936"/><stop offset=".65" stop-color="#050710"/><stop offset="1" stop-color="#146453"/></linearGradient>
  <linearGradient id="rim"><stop stop-color="#37363a"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#535057"/></linearGradient>
  <g id="side">
  <path fill="#111216" d="M60 190Q66 92 154 59L93 153 173 141 69 215Z"/>
  <path fill="white" d="M68 170 142 75 105 141 170 135Z"/>
  <path fill="#111216" d="M52 284 199 351 217 432 76 393Z"/>
  <path fill="#fafafa" d="M53 301 176 358 192 400 169 370 60 335Z"/>
- <path stroke="#fb352b" stroke-width="6" d="M66 360 170 398"/>
+ <path stroke="#ffc904" stroke-width="6" d="M66 360 170 398"/>
  <circle cx="62" cy="233" r="24" fill="#17191e" stroke="#555" stroke-width="3"/>
  <circle cx="62" cy="233" r="12" fill="url(#rim)"/>
  <path stroke="#111" stroke-width="5" d="M56 238 68 228"/>
  <path fill="#151518" d="M128 87 197 54 178 87Z"/>
- <path fill="#fa7665" d="M124 88 200 49 183 57Z"/>
+ <path fill="#06ae86" d="M124 88 200 49 183 57Z"/>
  </g>
 </defs>
-<path fill="url(#shell)" stroke="#fa5246" stroke-width="2" d="M240 25Q53 25 43 211L48 303 65 396Q240 493 415 396L432 303 437 211Q427 25 240 25Z"/>
-<path fill="none" stroke="#ffbdb0" stroke-opacity=".55" stroke-width="4" d="M86 103Q180 -16 361 67"/>
+<path fill="url(#shell)" stroke="#474d46" stroke-width="2" d="M240 25Q53 25 43 211L48 303 65 396Q240 493 415 396L432 303 437 211Q427 25 240 25Z"/>
+<path fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="4" d="M86 103Q180 -16 361 67"/>
 <path fill="#090b10" d="M53 199Q105 126 240 131Q375 126 427 199L420 289 268 342H212L60 289Z"/>
 <path fill="url(#glass)" stroke="url(#rim)" stroke-width="3" d="M67 207Q240 91 413 207L400 270Q240 359 80 270Z"/>
 <path fill="#fff" opacity=".17" d="M81 209 168 171 118 282 93 271ZM189 168 202 165 148 296 136 291ZM374 195 396 207 365 282 339 293Z"/>
@@ -25,5 +25,5 @@
 <path fill="#08090d" d="M198 352H282L264 404H216Z"/>
 <path stroke="#535459" stroke-width="5" d="M211 363H269M215 375H265M220 387H260"/>
 <path fill="#111216" stroke="#48484d" stroke-width="2" d="M65 392Q240 468 415 392L410 415Q240 496 70 415Z"/>
-<text x="240" y="124" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-style="italic" font-size="84" fill="white" stroke="#18060b" stroke-width="9" paint-order="stroke">21</text>
+<text x="240" y="124" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-style="italic" font-size="84" fill="white" stroke="#061611" stroke-width="9" paint-order="stroke">21</text>
 </svg>
