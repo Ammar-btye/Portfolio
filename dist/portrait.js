@@ -2,7 +2,7 @@
 const frame = document.querySelector('.portrait-frame')
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
 // Radius in portrait-height units, shared by the shader and the CSS fallback.
-const radius = .10
+const radius = .23
 
 const vertex = `#version 300 es
 precision highp float;

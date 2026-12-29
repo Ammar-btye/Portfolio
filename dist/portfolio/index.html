@@ -8,10 +8,12 @@
     <link rel="preload" href="../graduation.jpg" as="image" />
     <link rel="stylesheet" href="../theme.css" />
     <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../profile.css" />
     <script type="module" src="../portrait.js"></script>
   </head>
   <body id="top">
     <header class="site-header">
+      <a class="race-number" href="../" aria-label="Replay the racing entrance">21</a>
       <nav aria-label="Primary">
         <a href="index.html" aria-current="page">About</a>
         <a href="projects.html">Projects</a>
@@ -22,8 +24,13 @@
     <main>
       <section class="hero section-shell">
         <div class="bio">
+          <div class="race-label">Driver profile</div>
           <h1>Syed Ammar<br><em>Hassan</em></h1>
-          <p class="hero-lede">I study computer science at the University of Central Florida, specializing in data analytics. My projects range from analyzing ride prices to building a live race engineer for F1 25.</p>
+          <p class="hero-lede">I study computer science and data analytics at the University of Central Florida. I built ApexAI, a live race engineer for F1 25 that compares laps and suggests setup changes.</p>
+          <a class="race-car" href="projects.html#projects" aria-label="Explore ApexAI, my F1 25 race engineer">
+            <img src="../grid-car.svg" alt="Green and gold number 21 race car">
+            <span>ApexAI · F1 25 ↗</span>
+          </a>
         </div>
         <div class="hero-visual">
           <div class="portrait-frame" tabindex="0" role="img" aria-label="Syed Ammar Hassan in his graduation cap and gown. Hover, tap or use the arrow keys to reveal one area at a time.">
@@ -38,7 +45,32 @@
           </div>
         </div>
       </section>
+      <section id="spotlight" class="work-section" aria-labelledby="team-title">
+        <div class="section-shell team-feature">
+          <div class="team-copy">
+            <span class="timeline-year">Knight Hacks IX · Orlando · October 2026</span>
+            <h2 id="team-title">Team SPOTlight</h2>
+            <p>At Knight Hacks, I teamed up with three other students to tackle NextEra’s challenge. How could we help plant operators spot problems during a robot dog’s inspection?</p>
+            <p>In the simulated data, 21 of 26 patrols marked complete had at least one failed check. We built SPOTlight so operators could replay Spot’s route, see what went wrong and decide what to do next.</p>
+            <a class="text-link" href="projects.html#spotlight">My work on SPOTlight ↗</a>
+          </div>
+          <div class="gallery" role="region" aria-roledescription="carousel" aria-label="Team photos">
+            <div class="slides">
+              <img src="../spotlight/0549.webp" alt="The four SPOTlight teammates smiling by the windows at Knight Hacks">
+              <img hidden src="../spotlight/0554.webp" alt="The team posing with folded arms and a thumbs-up">
+              <img hidden src="../spotlight/0558.webp" alt="The four teammates leaning toward the camera and flashing peace signs">
+              <img hidden src="../spotlight/0560.webp" alt="The team alongside a whiteboard sketch of a dragon named Leonard">
+            </div>
+            <div class="slide-controls">
+              <button aria-label="Previous photo">←</button>
+              <span aria-live="polite" aria-atomic="true">1 / 4</span>
+              <button aria-label="Next photo">→</button>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
+    <script type="module" src="../gallery.js"></script>
     <footer class="footer section-shell"><span>© 2026 Syed Ammar Hassan</span><a class="text-link" href="#top">Back to top ↑</a></footer>
   </body>
 </html>
